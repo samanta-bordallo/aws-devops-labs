@@ -1,0 +1,5 @@
+# First invocation (cold start)
+REPORT  Duration: 1.86 ms    Billed Duration: 106 ms  Memory Size: 128 MB  Max Memory Used: 35 MB  Init Duration: 103.46 ms
+
+# Second invocation (warm start)
+REPORT  Duration: 30.54 ms   Billed Duration: 31 ms   Memory Size: 128 MB  Max Memory Used: 35 MB

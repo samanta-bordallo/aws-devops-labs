@@ -1,0 +1,7 @@
+{
+  "statusCode": 200,
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "body": "{\"message\": \"Hello from Lambda\", \"time\": \"2026-12-08T11:44:20.215161+00:00\"}"
+}

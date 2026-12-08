@@ -1,0 +1,28 @@
+{
+    "version": "2.0",
+    "routeKey": "$default",
+    "rawPath": "/",
+    "rawQueryString": "",
+    "headers": {
+        "x-amzn-tls-version": "TLSv1.3",
+        "x-forwarded-proto": "https",
+        "x-forwarded-port": "443",
+        "x-forwarded-for": "<REDACTED>",
+        "host": "<REDACTED>.lambda-url.eu-north-1.on.aws",
+        "user-agent": "<REDACTED>"
+    },
+    "requestContext": {
+        "accountId": "anonymous",
+        "apiId": "<REDACTED>",
+        "domainName": "<REDACTED>.lambda-url.eu-north-1.on.aws",
+        "http": {
+            "method": "GET",
+            "path": "/",
+            "protocol": "HTTP/1.1",
+            "sourceIp": "<REDACTED>",
+            "userAgent": "<REDACTED>"
+        },
+        "stage": "$default"
+    },
+    "isBase64Encoded": false
+}
