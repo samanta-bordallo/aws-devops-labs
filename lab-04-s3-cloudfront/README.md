@@ -41,3 +41,24 @@ curl -si https://<DISTRIBUTION-DOMAIN>/ | grep -iE 'x-cache|age|last-modified|ve
 - [x] Emptied and deleted the bucket
 - [x] Deleted the WAF web ACL, if one was created
 - [x] Checked billing: $0 due ($0.02 of usage this month across all labs, covered by free plan credits)
+
+## The same lab with Terraform
+The whole setup is also described in [`terraform/main.tf`](terraform/main.tf): bucket, public access block, page upload, OAC, distribution and bucket policy.
+
+```bash
+aws login --profile lab   # temporary credentials, no access keys
+eval "$(aws configure export-credentials --profile lab --format env)"
+cd terraform
+terraform init
+terraform plan            # preview
+terraform apply           # create
+terraform destroy         # delete everything
+```
+
+What I saw:
+- `plan` showed `6 to add`; `apply` built it all, about 3 minutes of which was the distribution.
+- After changing the page to `Version 3`, `apply` re-uploaded only the file (detected through `etag`).
+- Terraform does not clear the CDN cache: I still had to run `aws cloudfront create-invalidation --distribution-id <DISTRIBUTION-ID> --paths "/*"`.
+- Temporary credentials expire (`ExpiredToken`); exporting them again fixes it.
+- The state file is Terraform's record of what it created. It stays out of git; `.terraform.lock.hcl` goes in.
+- `destroy` removed everything: the site stopped resolving and the bucket returned 404.

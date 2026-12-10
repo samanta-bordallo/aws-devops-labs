@@ -13,7 +13,7 @@ All labs run in `eu-north-1` on a free-plan account, with made-up data only.
 
 ## Next
 
-- Terraform (recreate these labs as code)
+- Terraform for labs 01-03 (lab 04 is done)
 - GitHub Actions CI/CD
 - Cloudflare, Sentry
 
