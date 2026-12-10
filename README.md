@@ -21,4 +21,4 @@ All labs run in `eu-north-1` on a free-plan account, with made-up data only.
 
 - No access keys, `.pem` files, `.env` files or Terraform state in the repo (see `.gitignore`).
 - Account IDs, IP addresses and public URLs are removed from anything I publish.
-- Everything is terminated or deleted at the end of each lab, then I check billing.
+- Everything is terminated or deleted at the end of each lab.

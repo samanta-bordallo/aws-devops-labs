@@ -33,4 +33,3 @@ I created a new role with `AWSLambdaBasicExecutionRole` ([`policies/lambda-basic
 ## Cleanup
 - [x] Deleted the Function URL, the function and its log group
 - [x] Deleted both IAM roles
-- [x] Checked billing: $0 due

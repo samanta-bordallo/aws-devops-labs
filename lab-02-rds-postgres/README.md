@@ -29,4 +29,4 @@
 ## Cleanup
 - [x] Deleted the RDS instance (no final snapshot)
 - [x] Terminated the EC2 instance
-- [x] Checked volumes and billing: nothing left, $0 due
+- [x] Checked that no volumes were left

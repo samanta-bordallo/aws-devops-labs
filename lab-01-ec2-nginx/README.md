@@ -31,4 +31,3 @@
 ## Cleanup
 - [x] Terminated the instance
 - [x] Checked that no volumes were left
-- [x] Checked billing: $0 due
