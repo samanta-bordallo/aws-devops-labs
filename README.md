@@ -9,10 +9,10 @@ All labs run in `eu-north-1` on a free-plan account, with made-up data only.
 | [01 - EC2 + Docker + nginx](lab-01-ec2-nginx/) | An Ubuntu VM, reached by SSH, running nginx in Docker | Security groups, key pairs, EBS, stop vs terminate |
 | [02 - RDS PostgreSQL](lab-02-rds-postgres/) | A private managed database reachable only from one EC2 instance | Security-group-to-security-group rules, TLS in transit, Single-AZ vs Multi-AZ |
 | [03 - Lambda (Python)](lab-03-lambda/) | A Python function behind an HTTPS Function URL, with logs in CloudWatch | Handler/event, cold vs warm start, least-privilege execution role |
+| [04 - S3 + CloudFront](lab-04-s3-cloudfront/) | A static page in a private bucket, served over HTTPS by a CDN | Origin Access Control, bucket policy, caching and invalidation |
 
 ## Next
 
-- S3 + CloudFront static site
 - Terraform (recreate these labs as code)
 - GitHub Actions CI/CD
 - Cloudflare, Sentry
